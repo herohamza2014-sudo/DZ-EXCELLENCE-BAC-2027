@@ -1,0 +1,6 @@
+{
+  "name": "أكاديمية التميز والنجاح - بكالوريا DZ 2027",
+  "description": "المنصة الرقمية المتكاملة للتميز والنجاح في بكالوريا الجزائر 2027 (رياضيات وفيزياء) - تمارين أصلية، حلول تفصيلية، خطط مراجعة ومساعد ذكي للطلبة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
